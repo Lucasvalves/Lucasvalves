@@ -17,11 +17,6 @@ I specialize in **APIs, third-party integrations and AI-powered features** — f
 - Full-stack features end to end: database modeling, backend, frontend and deploy
 - AI-powered features with LLMs and agents
 
-### ⭐ Featured projects
-| Project | What it shows | Stack |
-|---|---|---|
-| [**Better Health**](https://github.com/Lucasvalves/better_health) · [demo](https://better-health-sigma.vercel.app/) | 3-service architecture + LangGraph AI agent that books appointments via the API | Next.js, Express, Fastify, LangGraph, PostgreSQL, Jest |
-| [**Dr. Agenda**](https://github.com/Lucasvalves/doctor-schedule) · [demo](https://doctor-schedule-qy99.vercel.app/) | SaaS with Stripe subscriptions, webhooks and Google OAuth | Next.js 15, Server Actions, Drizzle, Stripe |
 
 ### 🛠️ Stack
 **Frontend:** React, Next.js, TypeScript, Tailwind, React Query
