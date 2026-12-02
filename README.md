@@ -19,10 +19,10 @@ I specialize in **APIs, third-party integrations and AI-powered features** — f
 
 
 ### 🛠️ Stack
-**Frontend:** React, Next.js, TypeScript, Tailwind, React Query
-**Backend:** Node.js, Express, Fastify, Prisma, Drizzle, REST
-**Data:** PostgreSQL, MongoDB, Redis
-**AI:** LangChain, LangGraph, OpenRouter
+**Frontend:** React, Next.js, TypeScript, Tailwind, React Query<br>
+**Backend:** Node.js, Express, Fastify, Prisma, Drizzle, REST<br>
+**Data:** PostgreSQL, MongoDB, Redis<br>
+**AI:** LangChain, LangGraph, OpenRouter<br>
 **Tooling:** Jest, Docker, GitHub Actions, Vercel
 
 ### 🔭 Currently exploring
