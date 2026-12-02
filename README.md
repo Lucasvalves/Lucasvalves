@@ -13,9 +13,9 @@ I specialize in **APIs, third-party integrations and AI-powered features** — f
 
 ### 💼 What I've worked on
 - **3+ years** building and maintaining production web applications
-- REST APIs and third-party integrations ([payments, messaging, CRMs])
+- REST APIs and third-party integrations (payments, messaging, CRMs)
 - Full-stack features end to end: database modeling, backend, frontend and deploy
-- [AI-powered features with LLMs and agents]
+- AI-powered features with LLMs and agents
 
 ### ⭐ Featured projects
 | Project | What it shows | Stack |
